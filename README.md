@@ -37,23 +37,28 @@ Applications are automatically routed to specific, mnemonic workspaces based on 
 
 Notable mnemonic assignments:
 - `a`: Antigravity
-- `b`: Bitwarden, Brave Browser
-- `c`: Cursor, Calendar, Chrome
+- `b`: Bitwarden, Brave Browser, Safari
+- `c`: Cursor, Calendar, Chrome, PDFViewer
 - `d`: Discord
 - `e`: Mail, Messages
 - `f`: Firefox, Finder
 - `i`: iTerm2, Images (Preview)
-- `t`: Terminal, Tor Browser, Telegram
+- `t`: Terminal
 - `v`: VSCode
-- `w`: WezTerm, WhatsApp
+- `w`: WezTerm
+- `z`: Telegram, WhatsApp
+- `3`: Zoom
+- `7`: Tor Browser
+- `8`: Timescribe
+- `9`: Super Productivity
 - `Floating`: Activity Monitor, Calculator, System Preferences, Apple TV, etc.
 
 ### Multi-Monitor Workspace Assignment
 Workspaces are strictly assigned to preferred monitors using a robust fallback system (e.g., `[1, 2, 3]`). This ensures workspaces predictably appear on your primary, secondary, or tertiary displays depending on which monitors are currently connected.
 
-- **Monitor 1** primarily hosts: `a`, `c`, `g`, `i`, `k`, `t`, `v`, `w`, `x` (Main Development tools & Terminals)
-- **Monitor 2** primarily hosts: `b`, `f`, `h`, `j`, `n`, `o`, `q`, `s`, `y` (Browsers, Notes, Media)
-- **Monitor 3** primarily hosts: `d`, `e`, `p`, `r`, `u`, `z` (Communication, Utilities, PDF/Docs)
+- **Monitor 1** primarily hosts: `a`, `c`, `g`, `i`, `k`, `t`, `v`, `w`, `x`, `7` (Main Development tools & Terminals)
+- **Monitor 2** primarily hosts: `b`, `f`, `h`, `j`, `n`, `o`, `q`, `s`, `y`, `8` (Browsers, Notes, Media)
+- **Monitor 3** primarily hosts: `d`, `e`, `p`, `r`, `u`, `z`, `3`, `9` (Communication, Utilities, PDF/Docs, Productivity)
 
 ## Installation
 

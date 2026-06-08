@@ -332,7 +332,7 @@ run = "move-node-to-workspace o"
 
 [[on-window-detected]]
 if.app-id = 'com.lalitaalaalitah.pdfviewerll'
-run = "move-node-to-workspace p"
+run = "move-node-to-workspace c"
 
 [[on-window-detected]]
 if.app-id = 'com.apple.Passwords'
@@ -344,11 +344,11 @@ run = "move-node-to-workspace r"
 
 [[on-window-detected]]
 if.app-id = 'com.apple.Safari'
-run = "move-node-to-workspace s"
+run = "move-node-to-workspace b"
 
 [[on-window-detected]]
 if.app-id = 'com.super-productivity.app'
-run = "move-node-to-workspace s"
+run = "move-node-to-workspace 9"
 
 [[on-window-detected]]
 if.app-id = 'net.sourceforge.skim-app.skim'
@@ -364,15 +364,15 @@ run = "move-node-to-workspace t"
 
 [[on-window-detected]]
 if.app-id = 'de.amplussoftware.timescribe'
-run = "move-node-to-workspace t"
+run = "move-node-to-workspace 8"
 
 [[on-window-detected]]
 if.app-id = 'ru.keepcoder.Telegram'
-run = "move-node-to-workspace t"
+run = "move-node-to-workspace z"
 
 [[on-window-detected]]
 if.app-id = 'org.torproject.torbrowser'
-run = "move-node-to-workspace t"
+run = "move-node-to-workspace 7"
 
 [[on-window-detected]]
 if.app-id = 'com.microsoft.VSCode'
@@ -384,11 +384,11 @@ run = "move-node-to-workspace w"
 
 [[on-window-detected]]
 if.app-id = 'net.whatsapp.WhatsApp'
-run = "move-node-to-workspace w"
+run = "move-node-to-workspace z"
 
 [[on-window-detected]]
 if.app-id = 'us.zoom.xos'
-run = "move-node-to-workspace z"
+run = "move-node-to-workspace 3"
 
 [[on-window-detected]]
 if.app-id = 'com.amazon.aiv.AIVApp'
@@ -404,8 +404,8 @@ run = "layout floating"
 
 [workspace-to-monitor-force-assignment]
 a = [1, 2, 3] # Antigravity, Activity Monitor -> Monitor 1
-b = [2, 1, 3] # Bitwarden, Brave -> Monitor 2
-c = [1, 2, 3] # Coding (Cursor), Calendar -> Monitor 1
+b = [2, 1, 3] # Bitwarden, Brave, Safari -> Monitor 2
+c = [1, 2, 3] # Coding (Cursor), Calendar, Chrome, PDFViewer -> Monitor 1
 d = [3, 2, 1] # Discord, Dictionary -> Monitor 3
 e = [3, 2, 1] # Email -> Monitor 3
 f = [2, 1, 3] # Firefox, Finder -> Monitor 2
@@ -416,27 +416,27 @@ j = [2, 1, 3] #
 k = [1, 2, 3] # Kitty, KeePass -> Monitor 1
 n = [2, 1, 3] # Notes, Notion -> Monitor 2
 o = [2, 1, 3] # Obsidian -> Monitor 2
-p = [3, 2, 1] # PDFViewer, Passwords, Preview -> Monitor 3
+p = [3, 2, 1] # Passwords, Preview -> Monitor 3
 q = [2, 1, 3] # QuickTime -> Monitor 2
 r = [3, 2, 1] # Reminders -> Monitor 3
-s = [2, 3, 1] # Safari, Skim, Super Productivity -> Monitor 2
-t = [1, 2, 3] # Terminal, Tor, Timescribe, Telegram -> Monitor 1
+s = [2, 3, 1] # Skim, Slack -> Monitor 2
+t = [1, 2, 3] # Terminal -> Monitor 1
 u = [3, 2, 1] # Utilities -> Monitor 3
 v = [1, 2, 3] # VSCode -> Monitor 1
-w = [1, 2, 3] # WezTerm, WhatsApp -> Monitor 1
+w = [1, 2, 3] # WezTerm -> Monitor 1
 x = [1, 2, 3] # Xcode -> Monitor 1
 y = [2, 1, 3] # YouTube -> Monitor 2
-z = [3, 2, 1] # Zoom -> Monitor 3
+z = [3, 2, 1] # Telegram, WhatsApp -> Monitor 3
 
 1 = [1, 2, 3]
 2 = [2, 1, 3]
-3 = [3, 2, 1]
+3 = [3, 2, 1] # Zoom -> Monitor 3
 4 = [1, 2, 3]
 5 = [2, 1, 3]
 6 = [3, 2, 1]
-7 = [1, 2, 3]
-8 = [2, 1, 3]
-9 = [3, 2, 1]
+7 = [1, 2, 3] # Tor Browser -> Monitor 1
+8 = [2, 1, 3] # Timescribe -> Monitor 2
+9 = [3, 2, 1] # Super Productivity -> Monitor 3
 0 = [2, 1, 3]
 [exec]
 inherit-env-vars = true
