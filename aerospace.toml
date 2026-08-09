@@ -331,7 +331,7 @@ if.app-name-regex-substring = '(?i)obsidian'
 run = "move-node-to-workspace o"
 
 [[on-window-detected]]
-if.app-id = 'com.lalitaalaalitah.pdfviewerll'
+if.app-id = 'com.example.pdfviewer'
 run = "move-node-to-workspace c"
 
 [[on-window-detected]]
